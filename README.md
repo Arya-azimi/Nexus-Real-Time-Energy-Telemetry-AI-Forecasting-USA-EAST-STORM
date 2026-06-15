@@ -62,7 +62,7 @@ Smart_Grid_Energy_Forecasting/
 
 ```bash
   git clone https://github.com/Arya-azimi/Nexus-Real-Time-Energy-Telemetry-AI-Forecasting-USA-EAST-STORM.git
-  cd Smart-Grid-Nexus
+  cd Nexus-Real-Time-Energy-Telemetry-AI-Forecasting-USA-EAST-STORM
 ```
 
 **2. Install dependencies:**

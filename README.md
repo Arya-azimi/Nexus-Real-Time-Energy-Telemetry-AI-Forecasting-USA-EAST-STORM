@@ -61,7 +61,7 @@ Smart_Grid_Energy_Forecasting/
 **1. Clone the repository:**
 
 ```bash
-  git clone [https://github.com/yourusername/Smart-Grid-Nexus.git](https://github.com/yourusername/Smart-Grid-Nexus.git)
+  git clone https://github.com/Arya-azimi/Nexus-Real-Time-Energy-Telemetry-AI-Forecasting-USA-EAST-STORM.git
   cd Smart-Grid-Nexus
 ```
 
